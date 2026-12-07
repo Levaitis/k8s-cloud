@@ -1,0 +1,145 @@
+apiVersion: v1
+entries:
+  cert:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:47.3002254Z"
+    description: cert-manager with proper config
+    digest: de5f4d79be82eb29e2503b3e83ae3197c31ee53607a27f9670b565850a0e8af4
+    name: cert
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/cert-0.1.4/cert-0.1.4.tgz
+    version: 0.1.4
+  control:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:47.676400026Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Headlamp k8s control panel with plugins
+    digest: 73e84e4121489e16bd0b3237fa497211fccda71f49751989ade56ac84b6a684b
+    name: control
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/control-0.2.5/control-0.2.5.tgz
+    version: 0.2.5
+  databases:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:47.924972283Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Operators for managing databases in the cluster.
+    digest: 3b03639d356e903216b51908dd3e3922a376d2a1e43ad9749717b0dd0b811d7d
+    name: databases
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/databases-0.1.0/databases-0.1.0.tgz
+    version: 0.1.0
+  dns:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:48.222902903Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: external-dns + extras
+    digest: f6d4c39ea5d2d148e9d76e13973cca7668930071ad7a1ae7d8c1f718ac902eda
+    name: dns
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/dns-0.1.2/dns-0.1.2.tgz
+    version: 0.1.2
+  gitops:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:48.53189309Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: FluxCD with some configuration
+    digest: dd7cdaca055fa7d85ccdc9d65ed04a882d7d5ba14965879a0807c600ffedb114
+    name: gitops
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/gitops-0.2.0/gitops-0.2.0.tgz
+    version: 0.2.0
+  ingress:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:48.765244184Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: NGINX ingress controller + extras
+    digest: 1463411ae3bcc1e366c9b159816fc574fe7961eab2bd8564fe32fb3d0ce670ce
+    name: ingress
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/ingress-0.2.9/ingress-0.2.9.tgz
+    version: 0.2.9
+  secrets:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:49.033341159Z"
+    description: external-secrets operator
+    digest: 70e2b6eb68bee1895ea03b36408a3e46fd7ab82d68a88a91acadf8f602eff86b
+    name: secrets
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/secrets-0.1.0/secrets-0.1.0.tgz
+    version: 0.1.0
+  sso:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:49.306564429Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Keycloak-based Signle-Sign-On and some useful extras
+    digest: a44b466dcd6300611bfee0ba9f2e68fe36890908bdda90e52b17efdef442a67f
+    name: sso
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/sso-0.7.4/sso-0.7.4.tgz
+    version: 0.7.4
+  storage:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:49.618505396Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Longhorn-based storage system
+    digest: 4aa6088689b36b4b8150bdc7e51fea0773740dc6c4ad04c5a8ba0444c992fe27
+    name: storage
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/storage-0.3.3/storage-0.3.3.tgz
+    version: 0.3.3
+  telemetry:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:49.879026662Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Prometheus + Loki + Grafana
+    digest: a3401ffffb2e07fea14cb63784191b640fb4b74d4ccad16b8fc94e806b0bcd3e
+    name: telemetry
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/telemetry-0.5.0/telemetry-0.5.0.tgz
+    version: 0.5.0
+  upgrade:
+  - apiVersion: v2
+    created: "2026-12-07T19:47:50.165144758Z"
+    description: Rancher system upgrade controller + plans
+    digest: 3e2a896c252b0368e976effef59034a7f023368c941ff8ee598385e3f508747b
+    name: upgrade
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/upgrade-0.1.3/upgrade-0.1.3.tgz
+    version: 0.1.3
+generated: "2026-12-07T19:47:50.165155478Z"
