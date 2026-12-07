@@ -1,0 +1,107 @@
+apiVersion: v1
+entries:
+  actualbudget:
+  - apiVersion: v2
+    appVersion: latest
+    created: "2026-12-07T19:45:53.27889575Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Actual Budget server + frontend
+    digest: 323f3690f1964d70b2993cd652dd7daad4e9f14a12e42fb9a79d53f47be133b6
+    name: actualbudget
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/actualbudget-0.1.3/actualbudget-0.1.3.tgz
+    version: 0.1.3
+  immich:
+  - apiVersion: v2
+    appVersion: 2.7.5
+    created: "2026-12-07T19:45:53.536956698Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Immich with SSO, redis, ML, and postgres database.
+    digest: 1803ad21badfff38b9f4d163a2c4c989e3d2d528d10eec5d28ab95835fb38a2e
+    name: immich
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/immich-0.1.8/immich-0.1.8.tgz
+    version: 0.1.8
+  mailuman:
+  - apiVersion: v2
+    created: "2026-12-07T19:45:53.824153584Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Mail server + mailing list service + Web UIs
+    digest: 17cbe168cce35cf11fc387a2cd0d3e17ae080cb876b6540a8a2050d27d31d0c0
+    name: mailuman
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/mailuman-0.6.2/mailuman-0.6.2.tgz
+    version: 0.6.2
+  nextcloud:
+  - apiVersion: v2
+    appVersion: 30.0.10
+    created: "2026-12-07T19:45:54.057306635Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Nextcloud with SSO and some useful extras
+    digest: 8f7aaf2da70821573b50f1fedf244ae9be9971077d0b849bd97a5050d8316beb
+    name: nextcloud
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/nextcloud-0.14.0/nextcloud-0.14.0.tgz
+    version: 0.14.0
+  rocketchat:
+  - apiVersion: v2
+    appVersion: 8.5.6
+    created: "2026-12-07T19:45:54.365924266Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Rocket.Chat with SSO and some useful extras
+    digest: 16cbf55fdfc76c1769d6da1ec6db5f24243c369f6ffd08db01b63281af23da77
+    name: rocketchat
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/rocketchat-0.6.6/rocketchat-0.6.6.tgz
+    version: 0.6.6
+  tandoor:
+  - apiVersion: v2
+    appVersion: "2.3"
+    created: "2026-12-07T19:45:54.646544343Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Recipes + shopping lists + X
+    digest: 14816cefa2949e42a2bfc752b4660619603792e482437ea2025e7daeb489a2b2
+    name: tandoor
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/tandoor-0.1.11/tandoor-0.1.11.tgz
+    version: 0.1.11
+  wordpress:
+  - apiVersion: v2
+    appVersion: 6.5.0
+    created: "2026-12-07T19:45:54.883003706Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Wordpress with SSO and some useful extras
+    digest: a2acebf439a8075a1e3af8a0c46c405f3496653922bbfc2b1d9c507ae25bb8c4
+    name: wordpress
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/wordpress-0.2.3/wordpress-0.2.3.tgz
+    version: 0.2.3
+generated: "2026-12-07T19:45:54.883014035Z"
