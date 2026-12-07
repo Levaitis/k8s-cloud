@@ -1,0 +1,125 @@
+apiVersion: v1
+entries:
+  default-snapshot-class:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-07T19:48:27.219703916Z"
+    description: Longhorn-based snapshot class
+    digest: 1e052a59faa0c17e6ba610d486325f8c2e2588dc5f6a8343c33424073632ce67
+    name: default-snapshot-class
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/default-snapshot-class-0.1.0/default-snapshot-class-0.1.0.tgz
+    version: 0.1.0
+  immich-config:
+  - apiVersion: v2
+    created: "2026-12-07T19:48:27.409600118Z"
+    description: Generate config file for immich.
+    digest: a5685b29215060a21ee21d1f40df9492407911699b5fac7627e98e984ccc9fdd
+    name: immich-config
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/immich-config-0.1.4/immich-config-0.1.4.tgz
+    version: 0.1.4
+  k3s-auto-upgrade-plan:
+  - apiVersion: v2
+    created: "2026-12-07T19:48:27.675276467Z"
+    description: Plan CR for automatic, non-disruptive k3s upgrades
+    digest: e0b729b7b6cb550894c0180d54a6745e2ca93d26314368ef22c03a5d9e1e57fc
+    name: k3s-auto-upgrade-plan
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/k3s-auto-upgrade-plan-0.1.2/k3s-auto-upgrade-plan-0.1.2.tgz
+    version: 0.1.2
+  letsencrypt-issuer:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-07T19:48:27.940039927Z"
+    description: Default ACME cluster issuer
+    digest: 300240273814e722fb9f115c751535e111b5e7a5d83d03830240bbc09f0fa5b4
+    name: letsencrypt-issuer
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/letsencrypt-issuer-0.1.0/letsencrypt-issuer-0.1.0.tgz
+    version: 0.1.0
+  namespace-isolation:
+  - apiVersion: v2
+    appVersion: 0.0.1
+    created: "2026-12-07T19:48:28.181276742Z"
+    description: Isolate target namespace via NetworkPolicy
+    digest: 795697163be61a030495e8971ded8802c91b7ea73b2f1ffd40db9c50b46c7f32
+    name: namespace-isolation
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/namespace-isolation-0.0.1/namespace-isolation-0.0.1.tgz
+    version: 0.0.1
+  nocodb-urls:
+  - apiVersion: v2
+    appVersion: 0.1.7
+    created: "2026-12-07T19:48:28.468876506Z"
+    description: Setup url secret for nocodb
+    digest: 963353673992122102a47727e77eee6a8dd9c9456a58b3c1775bd91e34e8c3e5
+    name: nocodb-urls
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/nocodb-urls-0.1.7/nocodb-urls-0.1.7.tgz
+    version: 0.1.7
+  pw-secret-gen:
+  - apiVersion: v2
+    created: "2026-12-07T19:48:28.70407265Z"
+    description: Password Secret Generator based on External Secrets Operator
+    digest: febd53b5f1a1e8b9a8fe61b7c3f39961c32623feffc0a26cf44af60dca851de1
+    name: pw-secret-gen
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/pw-secret-gen-0.1.0/pw-secret-gen-0.1.0.tgz
+    version: 0.1.0
+  rocketchat-mongodb-urls:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-07T19:48:28.910178073Z"
+    description: Setup mongodb url secret for rocketchat
+    digest: 9afa9c3a23a0e0e1e3de9419090bf3649a68aa300e14a1150e22d6854e32809e
+    name: rocketchat-mongodb-urls
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/rocketchat-mongodb-urls-0.1.0/rocketchat-mongodb-urls-0.1.0.tgz
+    version: 0.1.0
+  sso-clients:
+  - apiVersion: v2
+    appVersion: 6.4.0
+    created: "2026-12-07T19:48:29.204184865Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Deploy OIDC or SAML clients via keycloak-config-cli
+    digest: 820f462da3fa083387c98d5fed509e45fc6895ac51c52c1f4f4ef2c67cb4403f
+    name: sso-clients
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/sso-clients-0.1.10/sso-clients-0.1.10.tgz
+    version: 0.1.10
+  tandoor-config:
+  - apiVersion: v2
+    appVersion: 0.1.0
+    created: "2026-12-07T19:48:29.471126789Z"
+    description: Setup config secret for Tandoor
+    digest: fa661b8da78c9c3fae240184e48565d00279b83b20e41f1df6c66b6dc2bf21da
+    name: tandoor-config
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/tandoor-config-0.1.0/tandoor-config-0.1.0.tgz
+    version: 0.1.0
+  teable-urls:
+  - apiVersion: v2
+    appVersion: 0.1.1
+    created: "2026-12-07T19:48:29.720132229Z"
+    description: Setup URL secret for Teable
+    digest: 2a85f57d13f7935c62aef70baf19ed6ae4c4da24c47768470a2de5eb3589f682
+    name: teable-urls
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/teable-urls-0.1.1/teable-urls-0.1.1.tgz
+    version: 0.1.1
+generated: "2026-12-07T19:48:29.720148219Z"
