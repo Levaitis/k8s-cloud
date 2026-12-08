@@ -62,6 +62,20 @@ entries:
   rocketchat:
   - apiVersion: v2
     appVersion: 8.5.6
+    created: "2026-12-08T16:51:08.069974805Z"
+    dependencies:
+    - name: common
+      repository: https://charts.bitnami.com/bitnami
+      version: ^1
+    description: Rocket.Chat with SSO and some useful extras
+    digest: 704843abbb36277015a1c2119b650524b8b74f7ed17e4c1a4ef184042da5ba66
+    name: rocketchat
+    type: application
+    urls:
+    - https://github.com/Levaitis/k8s-cloud/releases/download/rocketchat-0.6.7/rocketchat-0.6.7.tgz
+    version: 0.6.7
+  - apiVersion: v2
+    appVersion: 8.5.6
     created: "2026-12-07T19:45:54.365924266Z"
     dependencies:
     - name: common
@@ -104,4 +118,4 @@ entries:
     urls:
     - https://github.com/Levaitis/k8s-cloud/releases/download/wordpress-0.2.3/wordpress-0.2.3.tgz
     version: 0.2.3
-generated: "2026-12-07T19:45:54.883014035Z"
+generated: "2026-12-08T16:51:08.069989673Z"
